@@ -1,17 +1,19 @@
-<h1> LANGKAH DAN CARA INSTALASI WEB RUMAH LANDRY </h1>
+# rumah_laundry
 
-- setelah download. extract file zip yang sudah didownload. masukkan kedalam satu folder. dan beri nama rumah_laundry.
-- copy atau cut folder rumah_laundry ke xampp/htdocs/ kemudian paste.
+<h1> LANGKAH DAN CARA INSTALASI WEB RUMAH LAUNDRY </h1>
 
-- langkah instalasi
-1. Aktifkan web server bisa menggunakan LAMP, XAMPP, WAMPP, dll.
-	Lalu aktifkan apache dan mysql.
-2. Buka web browser, ketikkan localhost/phpmyadmin pada address bar.
-3. Buat sebuah database dengan nama laundry_app.
-4. Setelah database dibuat, klik database laundry_app.
-5. Import file sql dengan cara klik menu/tab impor pada bagian atas phpmyadmin.
-6. klik Choose file, lalu cari file laundry_app.sql yang sudah disediakan, terakhir klik tombol kirim/go (scroll ke bawah).
-7. Buka tab baru pada web browser kemudian ketikkan localhost/rumah_laundry/
-8. Terakhir, login terlebih dahulu isi username dan password:
-   username: admin
-   password: admin
+- Setelah download, extract file zip yang sudah didownload dan masukkan ke dalam satu folder. Beri nama folder `rumah_laundry`.
+- Copy atau cut folder `rumah_laundry` ke `xampp/htdocs/`, kemudian paste.
+
+### Langkah Instalasi:
+1. Aktifkan web server seperti **XAMPP**, **LAMP**, atau **WAMP**.
+   Aktifkan modul **Apache** dan **MySQL**.
+2. Buka web browser, ketikkan `localhost/phpmyadmin` di address bar.
+3. Buat database baru dengan nama **laundry_app**.
+4. Setelah database dibuat, klik database `laundry_app`.
+5. Klik tab **Import** di bagian atas phpMyAdmin.
+6. Klik **Choose file**, cari file `laundry_app.sql` yang sudah disediakan, lalu klik tombol **Go**.
+7. Setelah berhasil diimport, buka tab baru di browser, lalu akses `localhost/rumah_laundry/`
+8. Login menggunakan:
+   - **Username:** `admin`
+   - **Password:** `admin`
